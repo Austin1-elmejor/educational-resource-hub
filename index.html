@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educational Resource Hub</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header> <div class="logo-container">
+  <div class="logo-placeholder">📘 ERH</div>
+  <!-- <h1>Educational Resource Hub</h1> -->
+</div>
+ <!-- <h1>Educational Resource Hub</h1> </div> -->
+  <nav> <ul class="nav-links"> <li><a href="index.html">Home</a></li> <li><a href="topic.html">Topics</a></li> <li><a href="resource.html">Resources</a></li> <li><a href="contact.html">Contact</a></li> </ul> </nav> <div class="search-bar"> <form> <input type="text" placeholder="Search..." name="search"> <button type="submit">Go</button> </form> </div> </div> </header>
+  <main>
+   <main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <bold></bold><h2>WELCOME TO ACCESSIBLE LEARNING PLATFORM</h2>
+    <p>Clear, structured resources for Computer Science, Economics, and Mathematics.</p></bold>
+  </section>
+
+  <section class="featured"> <h2>Featured Topics</h2> <div class="grid"> <div class="card"> <h3>Computer Science</h3> <p>Algorithms, programming, and system design explained step by step.</p> <a href="topic.html">Explore</a> </div> <div class="card"> <h3>Economics</h3> <p>Understand labour, demand, and market structures with clarity.</p> <a href="topic.html">Explore</a> </div> <div class="card"> <h3>Mathematics</h3> <p>Formulas, worked examples, and practice problems for all levels.</p> <a href="topic.html">Explore</a> </div> <!-- New Cards --> <div class="card"> <h3>Physics</h3> <p>Explore motion, energy, and the laws of nature with practical examples.</p> <a href="topic.html">Explore</a> </div> <div class="card"> <h3>History</h3> <p>Discover key events, civilizations, and lessons from the past.</p> <a href="topic.html">Explore</a> </div> </div> </section> <!-- Learning Videos --> <section class="videos"> <h2>Learning Videos</h2> <div class="video-grid"> <div class="video-card"> <h3>Intro to Algorithms</h3> <iframe width="300" height="200" src="https://www.youtube.com/embed/8hly31xKli0" title="Algorithms video"></iframe> </div> <div class="video-card"> <h3>Economics Basics</h3> <iframe width="300" height="200" src="https://www.youtube.com/embed/3ez10ADR_gM" title="Economics video"></iframe> </div> <div class="video-card"> <h3>Math Foundations</h3> <iframe width="300" height="200" src="https://www.youtube.com/embed/2SpuBqvNjHI" title="Math video"></iframe> </div> <!-- New Videos --> <div class="video-card"> <h3>Physics Explained</h3> <iframe width="300" height="200" src="https://www.youtube.com/embed/uyH2FoyQXbg" title="Physics video"></iframe> </div> <div class="video-card"> <h3>World History Overview</h3> <iframe width="300" height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="History video"></iframe> </div> </div> </section> </main>
+
+  <!-- Quick Links -->
+  <section class="quick-links">
+    <h2>Quick Access</h2>
+    <ul>
+      <li><a href="topic.html">Browse Topics</a></li>
+      <li><a href="resource.html">Extra Resources</a></li>
+      <li><a href="contact.html">Get in Touch</a></li>
+    </ul>
+  </section>
+  <section class="browse-topics">
+  <h2>Browse Topics</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Computer Science</h3>
+      <p>Algorithms, programming, and system design.</p>
+      <a href="topics.html#cs">Explore</a>
+    </div>
+    <div class="card">
+      <h3>Economics</h3>
+      <p>Labour, demand, and market structures.</p>
+      <a href="topics.html#econ">Explore</a>
+    </div>
+    <div class="card">
+      <h3>Mathematics</h3>
+      <p>Algebra, calculus, and problem solving.</p>
+      <a href="topics.html#math">Explore</a>
+    </div>
+    <div class="card">
+      <h3>Physics</h3>
+      <p>Motion, energy, and natural laws.</p>
+      <a href="topics.html#physics">Explore</a>
+    </div>
+    <div class="card">
+      <h3>History</h3>
+      <p>Ancient civilizations and world events.</p>
+      <a href="topics.html#history">Explore</a>
+    </div>
+  </div>
+</section>
+<section class="extra-resources">
+  <h2>Extra Resources</h2>
+  <div class="video-grid">
+    <div class="video-card">
+      <h3>Algorithms Explained</h3>
+      <iframe width="300" height="200" src="https://www.youtube.com/embed/8hly31xKli0"></iframe>
+    </div>
+    <div class="video-card">
+      <h3>Economics Basics</h3>
+      <iframe width="300" height="200" src="https://www.youtube.com/embed/3ez10ADR_gM"></iframe>
+    </div>
+  </div>
+  <ul>
+    <li><a href="https://openstax.org">OpenStax Textbooks</a> – Free academic books</li>
+    <li><a href="https://khanacademy.org">Khan Academy</a> – Video lessons</li>
+    <li><a href="https://desmos.com">Desmos</a> – Math graphing tool</li>
+  </ul>
+</section>
+<section class="get-in-touch">
+  <h2>Get in Touch</h2>
+  <p>Have questions or feedback? Reach out below:</p>
+  <form onsubmit="return validateForm()">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Your Name"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Your Email"><br><br>
+
+    <label for="subject">Subject:</label><br>
+    <select id="subject" name="subject">
+      <option value="cs">Computer Science</option>
+      <option value="econ">Economics</option>
+      <option value="math">Mathematics</option>
+      <option value="physics">Physics</option>
+      <option value="history">History</option>
+    </select><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" placeholder="Your Message"></textarea><br><br>
+
+    <button type="submit">Send</button>
+  </form>
+
+  <div class="social-links">
+    <h3>Connect with us</h3>
+    <ul>
+      <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+      <li><a href="https://github.com" target="_blank">GitHub</a></li>
+      <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>About</h4>
+      <p>Accessible learning resources for Computer Science <br> Economics <br> and Mathematics.</p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="topic.html">Topics</a></li>
+        <li><a href="resource.html">Resources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="http://127.0.0.1/lms">General LMS</a></li> <!-- LMS link -->
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <ul class="social-links">
+        <li><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+        <li><a href="https://www.youtube.com" target="_blank">YouTube</a></li>
+        <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+        <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Austin | Educational Resource Hub. All rights reserved.</p>
+  </div>
+</footer>
+
+</html>
